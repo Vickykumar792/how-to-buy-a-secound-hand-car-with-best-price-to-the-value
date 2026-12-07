@@ -1,0 +1,70 @@
+{
+  "dataset_source": "https://raw.githubusercontent.com/stat-lu/dataviz/main/data/us_cars.csv",
+  "date_accessed": "2026-11-20",
+  "raw_rows": 2499,
+  "cleaned_rows": 2447,
+  "median_price_cleaned": 17100,
+  "mean_price_cleaned": 19140.54,
+  "medians": {
+    "median_price_by_mileage_band": {
+      "(0, 25000]": 24500,
+      "(25000, 50000]": 16500,
+      "(50000, 100000]": 13000,
+      "(100000, 200000]": 6000,
+      "(200000, 500000]": 4105
+    },
+    "median_price_by_age_band": {
+      "(-1, 2]": 20998,
+      "(2, 5]": 15268,
+      "(5, 10]": 7300,
+      "(10, 20]": 1410,
+      "(20, 30]": 25
+    },
+    "median_price_by_brand_n10plus": {
+      "bmw": 29550,
+      "ford": 22400,
+      "mercedes-benz": 21450,
+      "buick": 20802,
+      "chrysler": 18400,
+      "chevrolet": 17800,
+      "dodge": 16900,
+      "infiniti": 13915,
+      "kia": 13150,
+      "gmc": 11900,
+      "nissan": 11450,
+      "jeep": 11015,
+      "honda": 6160,
+      "hyundai": 4690
+    },
+    "median_price_clean_vs_salvage": {
+      "clean vehicle": 18000,
+      "salvage insurance": 1900
+    }
+  },
+  "model": {
+    "n_train": 1957,
+    "n_test": 490,
+    "mae": 7463.13,
+    "rmse": 10282.72,
+    "r2": 0.2752,
+    "coefficients": {
+      "brand_top_chevrolet": 4046.06,
+      "brand_top_chrysler": 2700.8,
+      "brand_top_dodge": 928.72,
+      "brand_top_ford": 5752.12,
+      "brand_top_gmc": -2832.29,
+      "brand_top_jeep": -4410.68,
+      "brand_top_nissan": -5260.02,
+      "brand_top_other": -660.9,
+      "age": -734.16,
+      "mileage": -0.09,
+      "salvage": -5562.81
+    },
+    "intercept": 23018.65
+  },
+  "charts": [
+    "median_price_by_brand.png",
+    "price_vs_age.png",
+    "price_vs_mileage.png"
+  ]
+}
